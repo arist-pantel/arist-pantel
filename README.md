@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" alt="Profile banner" width="100%">
+</p>
 <h1 align="center">Aristomenis Pantelopoulos</h1>
 
 <p align="center">
